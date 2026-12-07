@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="vitor">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#0a0a0a">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <title>Seu treino</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/treino.css">
+</head>
+<body>
+  <main class="app-shell">
+    <header class="topbar">
+      <div class="brand" data-brand>Treino<span>.</span></div>
+      <button type="button" class="btn btn-ghost" id="btn-reset">Zerar progresso</button>
+    </header>
+
+    <section id="error" class="panel hidden">
+      <p class="eyebrow">Link inválido</p>
+      <h1>Treino não encontrado</h1>
+      <p class="lead">Peça um novo link ao seu personal.</p>
+    </section>
+
+    <section id="content" class="stack hidden">
+      <header class="aluno-header">
+        <p class="eyebrow">Ficha do dia</p>
+        <h1 id="treino-title">Seu treino</h1>
+        <p class="lead" id="treino-subtitle"></p>
+        <p id="treino-notes" class="panel hidden" style="margin-top: 0.85rem;"></p>
+        <div class="progress-label">
+          <span id="progress-label">0 de 0 concluídos</span>
+        </div>
+        <div class="progress-bar" aria-hidden="true">
+          <span id="progress-bar"></span>
+        </div>
+      </header>
+
+      <div id="exercise-list" class="exercise-list"></div>
+    </section>
+  </main>
+
+  <script src="js/core.js"></script>
+  <script src="js/aluno.js"></script>
+</body>
+</html>

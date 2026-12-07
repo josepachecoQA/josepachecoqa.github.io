@@ -1,0 +1,40 @@
+{
+  "v": 1,
+  "id": "treino_exemplo_vitor",
+  "personal": "vitor",
+  "title": "Treino A — Superior",
+  "alunoNome": "Aluno demonstração",
+  "notes": "Aquecer 5 minutos. Priorize técnica antes de carga.",
+  "exercises": [
+    {
+      "id": "ex_supino",
+      "name": "Supino reto com barra",
+      "sets": 4,
+      "reps": "8-10",
+      "load": "Progressão semanal",
+      "rest": "90s",
+      "notes": "Escápulas retraídas, controle na descida.",
+      "gifUrl": ""
+    },
+    {
+      "id": "ex_remada",
+      "name": "Remada curvada",
+      "sets": 4,
+      "reps": "10",
+      "load": "",
+      "rest": "75s",
+      "notes": "Tronco estável, puxar para o umbigo.",
+      "gifUrl": ""
+    },
+    {
+      "id": "ex_desenvolvimento",
+      "name": "Desenvolvimento com halteres",
+      "sets": 3,
+      "reps": "10-12",
+      "load": "",
+      "rest": "60s",
+      "notes": "Evite arquear a lombar.",
+      "gifUrl": ""
+    }
+  ]
+}
